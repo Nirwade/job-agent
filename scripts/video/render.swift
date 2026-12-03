@@ -66,7 +66,7 @@ func buffer(_ img: CGImage, _ pool: CVPixelBufferPool) -> CVPixelBuffer {
 
 let writer = try! AVAssetWriter(outputURL: outURL, fileType: .mp4)
 let input = AVAssetWriterInput(mediaType: .video, outputSettings: [AVVideoCodecKey: AVVideoCodecType.h264, AVVideoWidthKey: W, AVVideoHeightKey: H,
-  AVVideoCompressionPropertiesKey: [AVVideoAverageBitRateKey: 700_000, AVVideoProfileLevelKey: AVVideoProfileLevelH264HighAutoLevel]])
+  AVVideoCompressionPropertiesKey: [AVVideoAverageBitRateKey: 450_000, AVVideoProfileLevelKey: AVVideoProfileLevelH264HighAutoLevel]])
 let adaptor = AVAssetWriterInputPixelBufferAdaptor(assetWriterInput: input, sourcePixelBufferAttributes: [kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_32BGRA, kCVPixelBufferWidthKey as String: W, kCVPixelBufferHeightKey as String: H])
 writer.add(input); writer.startWriting(); writer.startSession(atSourceTime: .zero)
 var frame: Int64 = 0

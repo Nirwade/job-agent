@@ -38,7 +38,7 @@ The demo runs the Job Agent's real code once, in six stages: **fetch** from the 
 
 ### Demo video
 
-[![Job Agent demo: find, screen, check the company date, gate, match, present](docs/media/demo-poster.png)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/d394a347-9d85-4e8c-8d49-5d4ab72189ff
 
 [Watch the demo](docs/media/demo.mp4). It shows one real run of the demo, from finding jobs to the final short list, at a readable pace, and what it costs: no paid APIs, 0 tokens for the search and checks, and about 99% fewer Claude tokens than sending every lead to Claude. Company names are hidden. How each step works is explained in [docs/demo.md](docs/demo.md).
 
