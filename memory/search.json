@@ -1,0 +1,19 @@
+{
+ "_note": "Where to look for jobs. Replace the [placeholders] with your own places, or leave a list empty to skip that tier. Every job is ranked: home area first, then nearby, then region, then major markets, then remote, then the rest of the country. Set remote_only to true to keep only remote jobs.",
+ "country": "United States",
+ "home": {
+  "label": "[Your City, State]",
+  "linkedin_location": "",
+  "radius_miles": 50,
+  "places": [],
+  "keep_all_levels": true
+ },
+ "nearby": {"label": "[Nearby cities]", "places": []},
+ "region": {"label": "[Your state]", "linkedin_location": "", "places": []},
+ "major_markets": ["san francisco", "bay area", "san jose", "palo alto", "mountain view", "sunnyvale", "oakland",
+                   "seattle", "bellevue", "redmond", "boston", "cambridge", "austin", "chicago", "los angeles",
+                   "washington", "arlington", "atlanta", "denver", "dallas", "houston", "new jersey", "philadelphia",
+                   "san diego", "raleigh", "miami", "phoenix", "minneapolis", "detroit", "new york"],
+ "remote": {"include": true, "remote_only": false},
+ "university_board": {"name": "", "search_url": ""}
+}

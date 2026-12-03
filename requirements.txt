@@ -1,0 +1,4 @@
+# The search, dates, screening, gate and demo use the Python standard library only.
+# Building resume and cover-letter files needs these, plus pdflatex (MacTeX/BasicTeX) and the `claude` CLI.
+python-docx>=1.1
+pytest>=8

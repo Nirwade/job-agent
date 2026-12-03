@@ -1,0 +1,8 @@
+{
+ "_note": "Copy to memory/contact.json (private, gitignored) and fill in your own details. Every link listed here must appear as a clickable link in each PDF.",
+ "name": "[Your Full Name]",
+ "location": "[City, State]",
+ "phone": "[(000) 000-0000]",
+ "email": "[you@example.com]",
+ "links": [["LinkedIn", "https://www.linkedin.com/in/[your-profile]"], ["GitHub", "https://github.com/[your-username]"], ["Portfolio", "https://[your-portfolio-url]"]]
+}

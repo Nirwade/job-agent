@@ -1,0 +1,25 @@
+# personal data: never in git (copy the *.example files instead)
+memory/*
+!memory/*.example.*
+!memory/loop_config.json
+!memory/workday_sites.json
+!memory/document_format.json
+!memory/schedule.json
+!memory/search.json
+!memory/document_agent.md
+!memory/document_review_steps.md
+!memory/humanscope_checklist.md
+!memory/PROMPTS-in-order.md
+skills/voice_samples/*
+!skills/voice_samples/*.example.md
+outputs/
+logs/
+.env
+.env.*
+*_token.json
+*_credentials.json
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.pytest_cache/

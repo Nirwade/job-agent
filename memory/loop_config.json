@@ -1,0 +1,14 @@
+{
+ "_note": "Budgets start low (2026-11-25) and are raised only when the benchmark shows a budget, not the job supply, stopped good work. The rules for dates (company site, 7 days) and eligibility are not settings: they never change here.",
+ "max_valid_packages_per_day": 10,
+ "max_strong_audits_per_day": 10,
+ "max_audits_per_day": 12,
+ "max_output_tokens_per_day": 150000,
+ "max_output_tokens_per_job": 35000,
+ "max_tries_per_step": 2,
+ "max_build_fix_rounds": 1,
+ "max_pipeline_minutes_per_day": 120,
+ "max_stage_failures_per_batch": 2,
+ "max_attempts_per_job": 3,
+ "max_large_company_packages_per_day": 3
+}

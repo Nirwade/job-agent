@@ -1,0 +1,22 @@
+{
+ "_note": "Every time and gap the system runs on. Edit, then run: python3 scripts/job_schedule.py show (check), job_schedule.py launchd --install (Mac jobs), job_schedule.py cowork (ready-to-paste Cowork texts in outputs/cowork/). Cowork task times are set in the Cowork app; the values here are what job_schedule.py prints and fills into the texts.",
+ "timezone": "America/New_York",
+ "mac": {
+  "leads":      {"check_every_minutes": 10, "refresh_every_minutes": 55, "start_hour": 5, "end_hour": 23},
+  "documents":  {"check_every_minutes": 5, "start_hour": 6, "end_hour": 23, "jobs_per_run": 3, "stale_lock_minutes": 90},
+  "board_watch": {"every_minutes": 180},
+  "backup":     {"every_minutes": 360}
+ },
+ "cowork": {
+  "daily_briefing": "06:30",
+  "daily_briefing_continue": "13:00",
+  "document_agent": ["08:00", "15:00"],
+  "gmail_tracker": "09:00"
+ },
+ "handoffs": {
+  "cowork_waits_for_mac_poll_minutes": 2,
+  "cowork_waits_for_mac_max_minutes": 20,
+  "gmail_lookback_hours": 26,
+  "gmail_first_run_days": 120
+ }
+}

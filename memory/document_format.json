@@ -1,0 +1,15 @@
+{
+ "_note": "Your resume and cover-letter format. Change any value; the prompts and the validator read them. The roles every resume must keep are the ### entries under ## Experience in memory/master_resume.md. The letter has three paragraphs because prompt C2 asks for that structure. To change the prompts themselves, edit PROMPTS in scripts/doc_agent.py and memory/PROMPTS-in-order.md.",
+ "resume": {
+  "bullets_min": 3,
+  "bullets_max": 6,
+  "pages_min": 2,
+  "pages_max": 3,
+  "summary_lines": "3 to 5"
+ },
+ "cover_letter": {
+  "max_words": 300,
+  "opening": "Hi, I am applying for the ",
+  "closing": "Sincerely, {name}"
+ }
+}

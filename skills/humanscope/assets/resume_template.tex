@@ -1,0 +1,105 @@
+% HumanScope ATS-safe resume template
+% Compile with: pdflatex resume_template.tex  (run twice for hyperref refs)
+% Every rule this template exists to satisfy is noted inline as a comment.
+
+\documentclass[11pt]{article}
+
+% --- Text encoding: REQUIRED so copy-pasted/ATS-extracted text is correct ---
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% --- Font: ATS-safe sans-serif (Helvetica clone via Nimbus Sans, always
+% available with pdflatex, no external font files needed). Swap the two
+% lines below for a serif look (Latin Modern) if preferred -- both are safe. ---
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+% Serif alternative (comment out helvet lines above, uncomment below):
+% \usepackage{lmodern}
+
+% --- Page geometry: generous margins, single column, no sidebars ---
+\usepackage[margin=0.75in]{geometry}
+
+% --- Hyperlinks: clickable but NOT colored (satisfies "no color" +
+% "real clickable hyperlinks" at the same time) ---
+\usepackage[hidelinks]{hyperref}
+
+% --- Paragraph spacing without using tables/graphics ---
+\usepackage{parskip}
+\setlength{\parindent}{0pt}
+
+% --- Bullet list spacing control (plain bullets, not a table/grid) ---
+\usepackage{enumitem}
+
+% Explicitly forbidden in this template, do not add:
+%   \usepackage{xcolor} / \textcolor / \color            (no color anywhere)
+%   \usepackage{tabularx}, \begin{tabular}                (no tables)
+%   \usepackage{graphicx} for icons/images                (no icons/images)
+%   \usepackage{multicol}, minipage-based side columns     (single column only)
+%   \usepackage{fancyhdr} header/footer contact info       (contact goes in body)
+
+% --- Section heading style: plain bold text, no rules/boxes/color ---
+\newcommand{\resumesection}[1]{%
+  \par\vspace{10pt}\noindent{\large\bfseries #1}\par\vspace{2pt}\noindent\rule{\linewidth}{0.4pt}\vspace{4pt}
+}
+
+% --- Title-left / Date-right on ONE line, using \hfill (not a table) ---
+\newcommand{\entryheader}[2]{%
+  \noindent\textbf{#1}\hfill\textit{#2}\par
+}
+% Second line for a subtitle (company/school) with location, same pattern
+\newcommand{\entrysubheader}[2]{%
+  \noindent\textit{#1}\hfill#2\par\vspace{2pt}
+}
+
+\pagestyle{empty} % no header/footer at all
+
+\begin{document}
+
+% ============ CONTACT BLOCK: in the body, top of page 1 ============
+\begin{center}
+  {\LARGE\bfseries Full Name}\par\vspace{4pt}
+  City, State \textbar\ (555) 555-5555 \textbar\ email@example.com \textbar\
+  \href{https://www.linkedin.com/in/PLACEHOLDER}{LinkedIn} \textbar\
+  \href{https://github.com/PLACEHOLDER}{GitHub} \textbar\
+  \href{https://portfolio-url.example}{Portfolio}
+\end{center}
+
+% ============ PROFESSIONAL SUMMARY ============
+\resumesection{Professional Summary}
+Two to four sentences. Specific technologies/domains named directly, no filler adjectives, no self-assessment clauses. See HumanScope prose rules 1--6 in SKILL.md before writing this.
+
+% ============ EXPERIENCE (reverse-chronological) ============
+\resumesection{Experience}
+
+\entryheader{Job Title}{Mon YYYY -- Mon YYYY}
+\entrysubheader{Company Name, City, State}{}
+\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=2pt]
+  \item Action-verb-led bullet with a specific named tool and a real metric.
+  \item Second bullet, different sentence structure than the first (no repeated template).
+\end{itemize}
+
+\entryheader{Job Title}{Mon YYYY -- Present}
+\entrysubheader{Company Name, City, State}{}
+\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=2pt]
+  \item Bullet.
+\end{itemize}
+
+% ============ EDUCATION ============
+\resumesection{Education}
+
+\entryheader{Degree Name}{Mon YYYY}
+\entrysubheader{Institution Name, City, State}{}
+
+% ============ SKILLS ============
+\resumesection{Skills}
+List specific named tools/languages/frameworks, grouped by category if helpful. No skill bars, no icons, no graphics.
+
+% ============ PROJECTS (optional) ============
+\resumesection{Projects}
+
+\entryheader{Project Name}{Mon YYYY}
+\begin{itemize}[leftmargin=*, itemsep=2pt, topsep=2pt]
+  \item Bullet with specific detail.
+\end{itemize}
+
+\end{document}

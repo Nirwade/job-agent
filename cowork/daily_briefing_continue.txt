@@ -1,0 +1,8 @@
+Continue today's Daily Briefing job run.
+
+1. Read the full rules in ~/job-agent/briefing-instructions/CURRENT-Dialy-Briefing-instructions.txt and follow them exactly. This is the same text as the Dialy Briefing task.
+2. Run: python3 ~/job-agent/scripts/briefing_run.py start
+   - If it prints "ANOTHER RUN IS IN PROGRESS" or "LEADS NOT READY", stop and reply only with that line.
+   - If it says there is no run state for today, run the whole workflow from Stage 0 as the Dialy Briefing would.
+   - Otherwise it resumes today's saved state: skip Stage 1 for any source that already has a recorded result, then continue Stage 3 (verification in batches) and Stage 4 (documents for verified jobs), P1 first.
+3. Finish with: python3 ~/job-agent/scripts/briefing_run.py finish, and write the report in the same format, covering only what this run added, plus the updated metrics.
